@@ -1,1 +1,0 @@
-[Questions list](https://rawgit.com/vvscode/js--base-course/master/questions/index.html)
