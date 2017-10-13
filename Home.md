@@ -1,6 +1,7 @@
-1. [Введение](https://github.com/vvscode/js--base-course/tree/master/00)
-1. [Занятие #1](https://rawgit.com/vvscode/js--base-course/master/01/cls/index.html) | [Задание #1](https://github.com/vvscode/js--base-course/tree/master/01/ht)
-1. [Занятие #2](https://rawgit.com/vvscode/js--base-course/master/02/cls/index.html) [Задание #2](https://github.com/vvscode/js--base-course/tree/master/02/ht)
-
+|                                                                                   	|                                                                            	|                                                       	|
+|-----------------------------------------------------------------------------------	|----------------------------------------------------------------------------	|-------------------------------------------------------	|
+| [Введение](https://github.com/vvscode/js--base-course/tree/master/00)             	|                                                                            	| Что нужно сделать ДО начала курса                     	|
+| [Занятие #1](https://rawgit.com/vvscode/js--base-course/master/01/cls/index.html) 	| [Задание #1](https://github.com/vvscode/js--base-course/tree/master/01/ht) 	| Вводное занятие и проверка подготовки к курсу         	|
+| [Занятие #2](https://rawgit.com/vvscode/js--base-course/master/02/cls/index.html) 	| [Задание #2](https://github.com/vvscode/js--base-course/tree/master/02/ht) 	| Объекты, протипы, функции, конструкторы, наследование 	|
 ---
 [Список вопросов](https://rawgit.com/vvscode/js--base-course/master/questions/index.html)
