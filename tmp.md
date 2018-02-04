@@ -14,7 +14,7 @@ Mocha blank tests
  - https://codepen.io/vvscode/pen/XgxJRJ
  - https://glitch.com/edit/#!/blank-mocha-tests
 
-React basic notes -- https://react-notes.glitch.me
+React basic notes -- https://glitch.com/edit/#!/react-notes
 
 VScode Online - https://stackblitz.com
 
