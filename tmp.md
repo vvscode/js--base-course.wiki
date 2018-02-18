@@ -20,4 +20,4 @@ VScode Online - https://stackblitz.com
 
 Filter tests-first example - https://codepen.io/vvscode/pen/PKbvro
 
-Contacts DB - https://www.hackerrank.com/challenges/ctci-contacts/problem
+Contacts DB - https://www.hackerrank.com/challenges/ctci-contacts/problem ( http://jsbin.com/siyazizuqo/edit?js,console )
