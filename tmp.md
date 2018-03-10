@@ -1,3 +1,7 @@
+Полиндром - https://glitch.com/edit/#!/palindrom-js
+
+
+
 https://codepen.io/vvscode/pen/NayLVR
 
 
