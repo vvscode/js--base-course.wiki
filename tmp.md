@@ -16,7 +16,7 @@ Hoogle - https://codepen.io/vvscode/pen/yzvxVJ
 
 Mocha blank tests 
  - https://codepen.io/vvscode/pen/XgxJRJ
- - https://glitch.com/edit/#!/blank-mocha-tests
+ - https://glitch.com/edit/#!/mocha-is-palindrom
 
 React basic notes -- https://glitch.com/edit/#!/react-notes
 
